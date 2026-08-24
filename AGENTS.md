@@ -56,4 +56,3 @@ Before committing an applicable change:
 
 Do not label a build a release candidate until every acceptance gate in
 `docs/goldi-franz-shakeout.md` passes with reproducible evidence.
-

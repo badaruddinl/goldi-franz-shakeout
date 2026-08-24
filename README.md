@@ -52,4 +52,3 @@ Git.
 The code was extracted without history from `badaruddinl/bot-ea` commit
 `5e242b84a89b60c93c7147f37f1dfb7a84a9a371`. This repository starts with a
 fresh `main` branch and contains no Revised, Bear, or GoldMSniperParity engine.
-
